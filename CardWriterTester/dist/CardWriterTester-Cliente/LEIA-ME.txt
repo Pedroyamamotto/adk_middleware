@@ -1,0 +1,12 @@
+PACOTE PRONTO PARA TESTE DE CARTAO RFID
+
+Como usar:
+1) Descompacte o arquivo ZIP em qualquer pasta.
+2) Dê duplo clique em "Abrir-Teste-Cartao.bat".
+3) Informe quarto, check-in e check-out.
+4) Aproxime o cartao quando solicitado.
+5) Teste o cartao na fechadura.
+
+Observacoes:
+- Este pacote usa o SDK do fabricante (LockSDK.dll) e nao grava em baixo nivel.
+- Se o gravador USB nao estiver conectado, a gravacao falhara.

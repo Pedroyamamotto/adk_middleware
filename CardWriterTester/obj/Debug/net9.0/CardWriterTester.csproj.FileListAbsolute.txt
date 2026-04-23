@@ -1,0 +1,14 @@
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\bin\Debug\net9.0\CardWriterTester.exe
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\bin\Debug\net9.0\CardWriterTester.deps.json
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\bin\Debug\net9.0\CardWriterTester.runtimeconfig.json
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\bin\Debug\net9.0\CardWriterTester.dll
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\bin\Debug\net9.0\CardWriterTester.pdb
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\obj\Debug\net9.0\CardWriterTester.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\obj\Debug\net9.0\CardWriterTester.AssemblyInfoInputs.cache
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\obj\Debug\net9.0\CardWriterTester.AssemblyInfo.cs
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\obj\Debug\net9.0\CardWriterTester.csproj.CoreCompileInputs.cache
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\obj\Debug\net9.0\CardWriterTester.dll
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\obj\Debug\net9.0\refint\CardWriterTester.dll
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\obj\Debug\net9.0\CardWriterTester.pdb
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\obj\Debug\net9.0\CardWriterTester.genruntimeconfig.cache
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\obj\Debug\net9.0\ref\CardWriterTester.dll

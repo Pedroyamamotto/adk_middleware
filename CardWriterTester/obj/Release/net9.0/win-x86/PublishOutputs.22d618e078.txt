@@ -1,0 +1,2 @@
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\dist\CardWriterTester-win-x86\CardWriterTester.pdb
+C:\Users\pedra\OneDrive\Área de Trabalho\adk\CardWriterTester\dist\CardWriterTester-win-x86\CardWriterTester.exe

@@ -1,0 +1,18 @@
+@PmsCardMiddleware_HostAddress = http://localhost:5000
+
+GET {{PmsCardMiddleware_HostAddress}}/card/health
+Accept: application/json
+
+###
+
+POST {{PmsCardMiddleware_HostAddress}}/card/issue
+Accept: application/json
+Content-Type: application/json
+
+{
+	"room": "101",
+	"checkin": "2026-04-22T14:00:00",
+	"checkout": "2026-04-25T12:00:00"
+}
+
+###

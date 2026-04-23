@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "PmsCardMiddleware/1.0.0": {
+        "runtime": {
+          "PmsCardMiddleware.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PmsCardMiddleware/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

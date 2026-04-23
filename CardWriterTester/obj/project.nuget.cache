@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "KHuYNuSq/uY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pedra\\OneDrive\\Área de Trabalho\\adk\\CardWriterTester\\CardWriterTester.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pedra\\.nuget\\packages\\microsoft.net.illink.tasks\\9.0.14\\microsoft.net.illink.tasks.9.0.14.nupkg.sha512",
+    "C:\\Users\\pedra\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\9.0.14\\microsoft.netcore.app.runtime.win-x86.9.0.14.nupkg.sha512",
+    "C:\\Users\\pedra\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\9.0.14\\microsoft.windowsdesktop.app.runtime.win-x86.9.0.14.nupkg.sha512",
+    "C:\\Users\\pedra\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\9.0.14\\microsoft.aspnetcore.app.runtime.win-x86.9.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

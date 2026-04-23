@@ -1,0 +1,20 @@
+PACOTE PRONTO PARA TESTE DE CARTAO RFID
+
+Como usar:
+1) Descompacte o arquivo ZIP em qualquer pasta.
+2) Dê duplo clique em "Abrir-Teste-Cartao.bat".
+3) Informe quarto, check-in e check-out.
+4) Aproxime o cartao quando solicitado.
+5) Teste o cartao na fechadura.
+
+Importante:
+- Feche totalmente o software HLS antes de executar este teste.
+- Esta versao tenta lockType 4 e 5 automaticamente.
+- Se precisar forcar manualmente:
+	CardWriterTester.exe --lockType=4 102 "2026-04-22 12:57:00" "2026-04-23 12:57:00"
+	ou
+	CardWriterTester.exe --lockType=5 102 "2026-04-22 12:57:00" "2026-04-23 12:57:00"
+
+Observacoes:
+- Este pacote usa o SDK do fabricante (LockSDK.dll) e nao grava em baixo nivel.
+- Se o gravador USB nao estiver conectado, a gravacao falhara.
