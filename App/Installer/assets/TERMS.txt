@@ -1,0 +1,8 @@
+TERMOS DE USO - CARDOPS AGENT
+
+1. Este software destina-se exclusivamente ao uso interno do cliente contratante.
+2. O software executa operacoes de cartao RFID conforme comandos recebidos da API CardOps.
+3. O cliente e responsavel por manter credenciais, API keys e infraestrutura em ambiente seguro.
+4. O uso indevido, copia nao autorizada ou engenharia reversa e proibido.
+5. Este software e fornecido no estado atual ("como esta"), sem garantias adicionais implicitas.
+6. Ao prosseguir com a instalacao, voce declara que leu e concorda com estes termos.

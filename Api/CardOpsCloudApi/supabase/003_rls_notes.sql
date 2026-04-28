@@ -1,0 +1,4 @@
+-- Observacao:
+-- Para este projeto, o acesso principal ao banco deve ocorrer somente pela API .NET.
+-- Nao habilite escrita publica direta para clientes externos.
+-- Se quiser usar RLS no Supabase, mantenha a tabela sem acesso anonimo e use apenas a service role no backend.

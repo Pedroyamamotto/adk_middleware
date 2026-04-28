@@ -1,0 +1,31 @@
+[ReaderInfo]
+Data=6A918E4AD2E3B1FB4B50FD0DE66675254B50FD0DE6667525D2D2D2D2D2D2D2D270E26793252DC20958F86DE3D3D2D2D2EBD5F91AD2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D26D8256388CC923E04527F9D300A7B8E84527F9D300A7B8E8D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D29E5E125E12D2D2D2D2D2D2D2D2D2E1411AF9D5EB4A52D86932D6D2D2D2D2D2D23752D869E59035F2D7D2D2D2BAE451D2E0E1E1E1B6D2D2D2D3D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D2D252D1D7DFE1E1E1E1DAEC89D2D2D2D2D216EC89D2D2D2D2D21AEE89D2521AD9699DE3F449E0E1E1E1A6ED89D2E461D86932D6D2D24AC5D2D2
+[CardData]
+Data=57F1430F1FFFB3BB243492313E2BB4FA2057A2E8BC6E2E7BFF2DD02B050838EA5C62550EA6862A439C840AD3C2D41BC7
+Sn=D5BD11C4
+[CONFIG]
+lastCmdTime=649448953
+lastIret=1
+lastFlags=0
+last_room_no=1.1.120
+lastCardSnr=031BCF12
+lastMakeTime=649448953
+[RECORDS]
+2026-04-23 10:32:26=|last_room_no=|lastIret=0|lastFlags=0x0000|lastCmdTime=0|lastMakeTime=0|lastCardSnr=||=||room_no=1.1.102|check_in_time=2026-04-23 10:33:00|check_out_time=2026-04-23 10:34:00|iflags=0x0000|waitMs=5000|curCmdTime=636330187|curIret=1|timeSpent=2344 mS
+
+2026-04-23 10:33:44=|last_room_no=1.1.102|lastIret=1|lastFlags=0x0000|lastCmdTime=636330187|lastMakeTime=636330171|lastCardSnr=031BCF12||=||room_no=1.1.102|check_in_time=2026-04-23 10:33:00|check_out_time=2026-04-23 10:39:00|iflags=0x0000|waitMs=5000|curCmdTime=636408484|curIret=1|timeSpent=2375 mS
+
+2026-04-23 10:34:37=|last_room_no=1.1.102|lastIret=1|lastFlags=0x0000|lastCmdTime=636408468|lastMakeTime=636408468|lastCardSnr=031BCF12||=||room_no=1.1.102|check_in_time=2026-04-23 10:34:00|check_out_time=2026-04-23 11:34:00|iflags=0x0000|waitMs=5000|curCmdTime=636461921|curIret=1|timeSpent=1015 mS
+
+2026-04-23 10:48:40=|last_room_no=1.1.102|lastIret=1|lastFlags=0x0000|lastCmdTime=636461921|lastMakeTime=636461921|lastCardSnr=031BCF12||=||room_no=1.1.102|check_in_time=2026-04-23 10:48:00|check_out_time=2026-04-23 12:48:00|iflags=0x0000|waitMs=5000|curCmdTime=637304843|curIret=-3|timeSpent=5078 mS
+
+2026-04-23 10:55:37=|last_room_no=1.1.102|lastIret=-3|lastFlags=0x0000|lastCmdTime=637304828|lastMakeTime=636461921|lastCardSnr=031BCF12||=||room_no=1.1.102|check_in_time=2026-04-23 10:55:00|check_out_time=2026-04-23 12:55:00|iflags=0x0000|waitMs=5000|curCmdTime=637721796|curIret=-3|timeSpent=5062 mS
+
+2026-04-23 10:56:06=|last_room_no=1.1.102|lastIret=-3|lastFlags=0x0000|lastCmdTime=637721796|lastMakeTime=636461921|lastCardSnr=031BCF12||=||room_no=1.1.102|check_in_time=2026-04-23 10:48:00|check_out_time=2026-04-23 12:48:00|iflags=0x0000|waitMs=5000|curCmdTime=637750234|curIret=1|timeSpent=2891 mS
+
+2026-04-23 13:36:12=|last_room_no=1.1.102|lastIret=1|lastFlags=0x0000|lastCmdTime=637750234|lastMakeTime=637750234|lastCardSnr=031BCF12||=||room_no=1.1.505|check_in_time=2026-04-23 13:35:00|check_out_time=2026-04-23 13:45:00|iflags=0x0000|waitMs=5000|curCmdTime=647356906|curIret=1|timeSpent=1469 mS
+
+2026-04-23 14:09:01=|last_room_no=1.1.505|lastIret=1|lastFlags=0x0000|lastCmdTime=647356906|lastMakeTime=647356906|lastCardSnr=031BCF12||=||room_no=1.1.120|check_in_time=2026-04-23 13:45:00|check_out_time=2026-04-23 15:45:00|iflags=0x0000|waitMs=5000|curCmdTime=649326031|curIret=1|timeSpent=2063 mS
+
+2026-04-23 14:11:04=|last_room_no=1.1.120|lastIret=1|lastFlags=0x0000|lastCmdTime=649326031|lastMakeTime=649326031|lastCardSnr=031BCF12||=||room_no=1.1.120|check_in_time=2026-04-23 13:35:00|check_out_time=2026-04-23 16:45:00|iflags=0x0000|waitMs=5000|curCmdTime=649448953|curIret=1|timeSpent=1219 mS
+

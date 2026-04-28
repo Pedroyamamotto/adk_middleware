@@ -1,0 +1,37 @@
+@CardOpsCloudApi_HostAddress = http://localhost:5001
+@IntegrationApiKey = CHANGE_ME_DESBRAVADOR_KEY
+@AgentApiKey = CHANGE_ME_AGENT_KEY
+
+POST {{CardOpsCloudApi_HostAddress}}/operations/issue
+Accept: application/json
+Content-Type: application/json
+x-api-key: {{IntegrationApiKey}}
+
+{
+	"requestId": "req-issue-001",
+	"room": "1.1.102",
+	"checkin": "2026-04-23T14:00:00Z",
+	"checkout": "2026-04-25T12:00:00Z",
+	"hotelId": "hotel-001"
+}
+
+###
+
+GET {{CardOpsCloudApi_HostAddress}}/operations/00000000-0000-0000-0000-000000000000
+Accept: application/json
+x-api-key: {{IntegrationApiKey}}
+
+###
+
+POST {{CardOpsCloudApi_HostAddress}}/agent/heartbeat
+Accept: application/json
+Content-Type: application/json
+x-agent-key: {{AgentApiKey}}
+
+{
+	"agentId": "agent-hotel-001",
+	"hotelId": "hotel-001",
+	"machineName": "RECEPCAO-PC"
+}
+
+###
